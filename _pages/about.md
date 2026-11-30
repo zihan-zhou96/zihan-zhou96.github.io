@@ -10,7 +10,7 @@ redirect_from:
 Biography
 ======
 
-I am a Ph.D. student in Computer Science at Johns Hopkins University, advised by Professor [Murat Kocaoglu](https://www.muratkocaoglu.com/). I moved to Johns Hopkins from Purdue ECE with my advisor in 2025. My research centers on causal machine learning, including causal discovery, Bayesian causal inference, and root-cause analysis, with broader interests in reliable and interpretable AI. Before my Ph.D., I received an M.S. in Electrical Engineering from Northwestern University (2021), supervised by Prof. [Thrasyvoulos Pappas](https://scholar.google.com/citations?user=FdtIIgkAAAAJ), and a B.S. in Space Science and Technology from Nanjing University (2019).
+I am a Ph.D. student in Computer Science at Johns Hopkins University, advised by Professor [Murat Kocaoglu](https://www.muratkocaoglu.com/). I moved to Johns Hopkins from Purdue ECE with my advisor in 2025. My research centers on causal machine learning, including causal discovery, Bayesian causal inference, and root-cause analysis, and more recently causal reasoning for multi-agent coordination and sequential decision-making. I am also broadly interested in reliable and interpretable AI. Before my Ph.D., I received an M.S. in Electrical Engineering from Northwestern University (2021), supervised by Prof. [Thrasyvoulos Pappas](https://scholar.google.com/citations?user=FdtIIgkAAAAJ), and a B.S. in Space Science and Technology from Nanjing University (2019).
 
 ## 📰 News
 
