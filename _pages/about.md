@@ -24,6 +24,10 @@ I am a Ph.D. student in Computer Science at Johns Hopkins University, advised by
 
 ## 🧑‍🏫 Teaching
 
+Head Teaching Assistant at Johns Hopkins University:
+
+- EN.601.482/682 Machine Learning: Deep Learning (Spring 2027)
+
 Teaching Assistant at Purdue University:
 
 - ECE 57000 Intro to AI (Fall 2023, Spring 2025)
