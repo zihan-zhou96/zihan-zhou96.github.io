@@ -1,4 +1,6 @@
 # Newest first. Each item: date (YYYY-MM-DD; only month and year are shown) and description (HTML allowed).
+- date: 2026-12-17
+  description: "Our paper 'Causal Discovery from Diverse Data' was accepted at ICLR 2027."
 - date: 2026-09-24
   description: "Our paper 'Towards Reliable LLM Evaluation: Correcting the Winner's Curse in Adaptive Benchmarking' was accepted at NeurIPS 2026."
 - date: 2026-07-26

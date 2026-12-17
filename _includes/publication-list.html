@@ -1,9 +1,10 @@
 {% assign pubs = site.publications | sort: "date" | reverse %}
 <ul class="pub-list">
 {% for pub in pubs %}
+  {% assign pub_year = pub.date | date: "%Y" %}{% if pub.year %}{% assign pub_year = pub.year %}{% endif %}
   <li>
     <strong>{{ pub.title }}</strong><br />
-    {{ pub.authors | replace: "Z. Zhou", "<strong>Z. Zhou</strong>" }}. <em>{{ pub.venue }}</em>, {{ pub.date | date: "%Y" }}.
+    {{ pub.authors | replace: "Z. Zhou", "<strong>Z. Zhou</strong>" }}. <em>{{ pub.venue }}</em>, {{ pub_year }}.
     {% if pub.paperurl %}<a href="{{ pub.paperurl }}">[paper]</a>{% endif %}
     {% if pub.codeurl %}<a href="{{ pub.codeurl }}">[code]</a>{% endif %}
     {% if pub.slidesurl %}<a href="{{ pub.slidesurl }}">[slides]</a>{% endif %}
